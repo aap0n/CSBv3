@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "terms": [
   {
    "code": "202620",
@@ -15,6 +15,11 @@
    "code": "202710",
    "name": "Winter 2027 (January-April)",
    "sections": 4118
+  },
+  {
+   "code": "202720",
+   "name": "Summer 2027 (May-August)",
+   "sections": 1062
   }
  ]
 }
